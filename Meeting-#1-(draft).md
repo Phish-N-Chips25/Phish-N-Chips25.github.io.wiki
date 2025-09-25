@@ -1,44 +1,44 @@
-# Guia de Preparação — Deteção de Phishing em URLs
+# Preparation Guide — Phishing Detection in URLs
 
-## 1. Análise Básica de URL
-- **Comprimento**: URLs muito longas ou com parâmetros excessivos.
-- **Ortografia**: domínios que imitam marcas conhecidas (ex.: `paypa1.com`).
-- **Subdomínios**: ex.: `login.secure.paypal.com.badsite.ru`.
-- **IP no domínio**: uso de endereços IP em vez de nomes de domínio.
-- **TLD suspeitos**: `.xyz`, `.top`, etc. (nem sempre maliciosos, mas comuns).
+## 1. Basic URL Analysis
+- **Length**: Very long URLs or with excessive parameters.
+- **Spelling**: Domains imitating well-known brands (e.g., `paypa1.com`).
+- **Subdomains**: e.g., `login.secure.paypal.com.badsite.ru`.
+- **IP in the domain**: Use of IP addresses instead of domain names.
+- **Suspicious TLDs**: `.xyz`, `.top`, etc. (not always malicious, but common).
 
-## 2. Análise de Reputação
-- **WHOIS & DNS**: idade do domínio, país de registo, servidores DNS.
-- **Listas negras**: Google Safe Browsing, PhishTank, OpenPhish.
-- **Histórico**: verificar versões antigas (Wayback Machine).
+## 2. Reputation Analysis
+- **WHOIS & DNS**: Domain age, registration country, DNS servers.
+- **Blacklists**: Google Safe Browsing, PhishTank, OpenPhish.
+- **History**: Check past versions (Wayback Machine).
 
-## 3. Análise de Conteúdo
-- **Certificado SSL/TLS**: validade e emissor.
-- **Cópia visual**: páginas que imitam logins de serviços conhecidos.
-- **Código HTML/JS**: scripts que capturam input ou fazem redirecionamentos ocultos.
+## 3. Content Analysis
+- **SSL/TLS certificate**: Validity and issuer.
+- **Visual copy**: Pages mimicking login pages of known services.
+- **HTML/JS code**: Scripts that capture input or perform hidden redirects.
 
-## 4. Análise Comportamental
-- **Sandboxing**: executar o site em ambiente isolado e observar comportamento.
-- **Tráfego de rede**: conexões a IPs/domínios de má reputação.
+## 4. Behavioral Analysis
+- **Sandboxing**: Execute the site in an isolated environment and observe behavior.
+- **Network traffic**: Connections to IPs/domains with poor reputation.
 
-## 5. Machine Learning / Heurísticas
-- Extrair *features* do URL (comprimento, entropia, nº de parâmetros, etc.).
-- Treinar modelos com datasets públicos (PhishTank, UCI ML datasets).
-- Classificação automática: phishing vs. benigno.
-
----
-
-## Perguntas a Colocar ao Perito
-1. Quais destas abordagens fazem mais sentido para o escopo do nosso projeto?  
-2. Devemos focar numa **prova de conceito prática** (ex.: plugin que alerta o utilizador) ou numa **análise académica** (modelo ML, comparação de métodos)?  
-3. Que datasets ou ferramentas recomenda para começar?  
-4. Como integrar deteção estática (features de URL) com dinâmica (sandbox/análise de tráfego)?  
-5. Que limitações legais/éticas devemos considerar ao recolher e testar URLs de phishing?
+## 5. Machine Learning / Heuristics
+- Extract URL *features* (length, entropy, number of parameters, etc.).
+- Train models with public datasets (PhishTank, UCI ML datasets).
+- Automatic classification: phishing vs. benign.
 
 ---
 
-## Próximos Passos
-- Escolher abordagem inicial (básica, reputação, ou ML).  
-- Definir escopo do projeto com base no aconselhamento do perito.  
-- Recolher dataset inicial de URLs benignos e maliciosos.  
-- Criar plano de desenvolvimento incremental (MVP → melhoria gradual).  
+## Questions to Ask the Expert
+1. Which of these approaches make the most sense for the scope of our project?  
+2. Should we focus on a **practical proof of concept** (e.g., a plugin that alerts the user) or on an **academic analysis** (ML model, comparison of methods)?  
+3. Which datasets or tools do you recommend to start with?  
+4. How can we integrate static detection (URL features) with dynamic detection (sandbox/traffic analysis)?  
+5. What legal/ethical limitations should we consider when collecting and testing phishing URLs?
+
+---
+
+## Next Steps
+- Choose an initial approach (basic, reputation, or ML).  
+- Define the project scope based on the expert’s advice.  
+- Collect an initial dataset of benign and malicious URLs.  
+- Create an incremental development plan (MVP → gradual improvement).  
