@@ -1,1 +1,0 @@
-Prepare and document meetings with the expert
